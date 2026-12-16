@@ -21,11 +21,11 @@ VALUES
 -- Insérer les utilisateurs
 INSERT INTO users(email, honorific, first_name, last_name, phone_number, password, register_date, role, company, address_id_address)
 VALUES
-    ('benevol@gmail.com', 'Mr', 'Benevole', 'Benevole', '0478123456', '$2a$10$RhuqWnpmyCGhub5l5LkDROKyFPTmEs8aYQJk0APqi.AlQ77NJROAS', NOW(), 'VOLUNTEER', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
-    ('a', 'Mr', 'Programmeur', 'Programmeur', '0478123456', '$2a$10$DjYR4XZWSRPsrKbtt7FIaucQjyF4/m.B.2faSitux9q6AXiCewKAe', NOW(), 'DEVELOPER', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
-    ('p', 'Mr', 'Producteur', 'Producteur', '0478123456', '$2a$10$g/jwItAOR0a5jYI9izZpMOJ9vJfB1vm3DKCjbdax/J89Ev6YfZQGy', NOW(), 'PRODUCER', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
-    ('g', 'Mr', 'Gestionnaire', 'Gestionnaire', '0478123456', '$2a$10$7kcbYv4d8bRWGBm.4kherOAlFVAoEZa//m3bXfEOd7rf0pO7jpEkW', NOW(), 'MANAGER', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
-    ('c', 'Mr', 'Client', 'Client', '0478123456', '$2a$10$x/6K.g8MJiT/jTSIzqPQY.s2DPOQCgF1m3aZe.yyhPzC92j8FeHV2', NOW(), 'CLIENT', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
+    ('benevol@gmail.com', 'Mr', 'Benevole', 'Benevole', '0478123456', '$2a$10$DErq6PaoATXpa2.wFmjwkOIsn3huwFxDSR4xewYlN7Hut1v6MVV8O', NOW(), 'VOLUNTEER', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
+    ('a', 'Mr', 'Programmeur', 'Programmeur', '0478123456', '$2a$10$DErq6PaoATXpa2.wFmjwkOIsn3huwFxDSR4xewYlN7Hut1v6MVV8O', NOW(), 'DEVELOPER', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
+    ('p', 'Mr', 'Producteur', 'Producteur', '0478123456', '$2a$10$DErq6PaoATXpa2.wFmjwkOIsn3huwFxDSR4xewYlN7Hut1v6MVV8O', NOW(), 'PRODUCER', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
+    ('g', 'Mr', 'Gestionnaire', 'Gestionnaire', '0478123456', '$2a$10$DErq6PaoATXpa2.wFmjwkOIsn3huwFxDSR4xewYlN7Hut1v6MVV8O', NOW(), 'MANAGER', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
+    ('c', 'Mr', 'Client', 'Client', '0478123456', '$2a$10$DErq6PaoATXpa2.wFmjwkOIsn3huwFxDSR4xewYlN7Hut1v6MVV8O', NOW(), 'CLIENT', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
     ('suzanne.droity@gmail.com', 'Mme', 'Suzanne', 'Droity', '0478123456', '$2a$10$RhuqWnpmyCGhub5l5LkDROKyFPTmEs8aYQJk0APqi.AlQ77NJROAS', NOW(), 'CLIENT', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
     ('manu.dubois@gmail.com', 'Mr', 'Manu', 'Dubois', '0478123456', '$2a$10$RhuqWnpmyCGhub5l5LkDROKyFPTmEs8aYQJk0APqi.AlQ77NJROAS', NOW(), 'MANAGER', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
     ('roger.maerckx@gmail.com', 'Mr', 'Roger', 'Maerckx', '0478123456', '$2a$10$RhuqWnpmyCGhub5l5LkDROKyFPTmEs8aYQJk0APqi.AlQ77NJROAS', NOW(), 'PRODUCER', 'Vinci', (SELECT id_address FROM addresses WHERE street = 'Rue de la Loi' AND number = '1')),
