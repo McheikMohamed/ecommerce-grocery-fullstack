@@ -10,19 +10,6 @@ import { UserContextType } from '../../types';
 */
 
 const App = () => {
-  /*
-  const { updateToken, authenticatedUser } = useContext(
-    UserContext,
-  ) as UserContextType;
-  const location = useLocation();
-
-  useEffect(() => {
-    // à chaque changement de page, on met à jour le token
-    if (authenticatedUser?.token) {
-      updateToken();
-    }
-  }, [location, authenticatedUser, updateToken]);
-*/
   return (
     <Box
       sx={{
